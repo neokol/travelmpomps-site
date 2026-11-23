@@ -198,6 +198,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             lastModified: new Date('2026-11-20'),
             changeFrequency: 'monthly' as const,
             priority: 0.7,
+        },
+        {
+            url: `${baseUrl}/blog/fthines-poleis-city-break-2027`,
+            lastModified: new Date('2026-11-23'),
+            changeFrequency: 'monthly' as const,
+            priority: 0.7,
         }
     ]
 }

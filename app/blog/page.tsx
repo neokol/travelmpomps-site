@@ -24,6 +24,13 @@ export const metadata: Metadata = {
 // Newest first — the first entry is shown as the featured post.
 const Posts = [
     {
+        name: "Οι πιο φθηνές πόλεις για city break 2027",
+        slug: "fthines-poleis-city-break-2027",
+        image: "/blog_images/city-break-2027-1.jpg",
+        title: "Οι πιο φθηνές πόλεις της Ευρώπης για city break το 2027",
+        description: "Βουκουρέστι, Τίρανα, Βελιγράδι, Κισινάου, Κουτάισι, Βίλνιους, Βαρσοβία και Κρακοβία — τιμές, πτήσεις και τι να δείτε."
+    },
+    {
         name: "Πράγα ή Βουδαπέστη για Χριστούγεννα",
         slug: "praga-i-voudapesti-xristougenna",
         image: "/blog_images/prague-vs-budapest-1.jpg",
