@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link'
 import SiteNavbar from '@/app/components/SiteNavbar'
 import { ImageGallery } from '@/app/components/ImageGallery'
 import { Widget2 } from '@/app/components/Widget2'
@@ -263,6 +264,13 @@ function Vienna() {
                     <Widget2 items={barcelonaItems} />
                 </div>
 
+                <div className="my-6 rounded-xl bg-white border-l-4 border-[#F76808] shadow-sm p-5 text-[#2E2E2F]">
+                    <strong>Νέο:</strong> βάλτε τα αξιοθέατα σε πρόγραμμα ανά ημέρα και δείτε το budget σας.{' '}
+                    <Link href="/planner/vienna" className="text-blue-600 underline">
+                        Φτιάξτε το δικό σας πρόγραμμα για τη Βιέννη
+                    </Link>
+                    .
+                </div>
                 <TableOfContents items={viennaTocItems} />
                 {/* Main sector */}
                 <div id="metafora" className="mt-8 scroll-mt-24">

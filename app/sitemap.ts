@@ -110,6 +110,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
             priority: 0.7,
         })),
         {
+            url: `${baseUrl}/planner`,
+            lastModified: new Date('2026-12-14'),
+            changeFrequency: 'monthly' as const,
+            priority: 0.7,
+        },
+        {
+            url: `${baseUrl}/planner/vienna`,
+            lastModified: new Date('2026-12-14'),
+            changeFrequency: 'monthly' as const,
+            priority: 0.7,
+        },
+        {
             url: `${baseUrl}/about`,
             lastModified: new Date('2025-07-31'),
             changeFrequency: 'yearly' as const,

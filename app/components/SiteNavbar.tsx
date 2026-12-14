@@ -149,6 +149,14 @@ function SiteNavbar({ variant = "solid" }: SiteNavbarProps) {
 
                 {/* Social icons (desktop) */}
                 <div className="hidden md:flex items-center space-x-2">
+                    {/* Sits here, not with the links, so the centered logo never covers it. */}
+                    <Link
+                        href="/planner"
+                        onClick={handleNavItemClick}
+                        className="rounded-full bg-[#F76808] px-4 py-2 font-bold text-white hover:bg-[#2E2E2F] transition-colors duration-200"
+                    >
+                        Planner
+                    </Link>
                     <a
                         href="https://tiktok.com/@travelmpomps"
                         target="_blank"
@@ -211,6 +219,13 @@ function SiteNavbar({ variant = "solid" }: SiteNavbarProps) {
                                 className="block px-4 py-3 font-bold text-white hover:text-[#F76808] text-xl"
                             >
                                 Blog
+                            </Link>
+                            <Link
+                                href="/planner"
+                                onClick={handleNavItemClick}
+                                className="block px-4 py-3 font-bold text-white hover:text-[#F76808] text-xl"
+                            >
+                                Planner
                             </Link>
                         </div>
                         <div className="flex justify-center space-x-8 pt-8">

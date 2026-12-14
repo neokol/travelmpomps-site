@@ -1,0 +1,1659 @@
+{
+  "schema_version": 2,
+  "city": "vienna",
+  "name": "Βιέννη",
+  "country": "Αυστρία",
+  "currency": "EUR",
+  "center": {
+    "lat": 48.2082,
+    "lon": 16.3738
+  },
+  "source": "https://travelmpomps.gr/destinations/vienna",
+  "updated": "2026-12",
+  "coords_note": "Οι συντεταγμένες είναι κατά προσέγγιση. Όσα έχουν verify: true θέλουν έλεγχο οπωσδήποτε.",
+  "image_note": "Βάλε τις φωτογραφίες στο /public/images/planner/vienna/<id>.jpg και γράψε το path στο image.",
+  "priority_legend": {
+    "1": "Μην το χάσετε",
+    "2": "Αξίζει",
+    "3": "Αν έχετε χρόνο"
+  },
+  "food_per_day": {
+    "low": 25,
+    "mid": 40,
+    "high": 70,
+    "checked": null
+  },
+  "transport": {
+    "checked": "2026-12",
+    "tickets": [
+      {
+        "id": "single",
+        "label": "Απλό εισιτήριο",
+        "price": 3.2,
+        "valid_hours": null
+      },
+      {
+        "id": "day",
+        "label": "24ωρο",
+        "price": 10.2,
+        "valid_hours": 24
+      },
+      {
+        "id": "week",
+        "label": "7 ημερών",
+        "price": 28.9,
+        "valid_hours": 168
+      }
+    ],
+    "city_card": [
+      {
+        "id": "card-24h",
+        "label": "Vienna City Card 24 ωρών",
+        "price": 19,
+        "valid_hours": 24
+      },
+      {
+        "id": "card-48h",
+        "label": "Vienna City Card 48 ωρών",
+        "price": 31,
+        "valid_hours": 48
+      },
+      {
+        "id": "card-72h",
+        "label": "Vienna City Card 72 ωρών",
+        "price": 37,
+        "valid_hours": 72
+      },
+      {
+        "id": "card-7d",
+        "label": "Vienna City Card 7 ημερών",
+        "price": 39,
+        "valid_hours": 168
+      }
+    ],
+    "airport": [
+      {
+        "id": "train",
+        "label": "Τρένο ÖBB προς Wien Hauptbahnhof",
+        "price": null
+      },
+      {
+        "id": "cat",
+        "label": "CAT προς Wien Mitte (με λεωφορείο όσο κρατούν τα έργα)",
+        "price": 14.9
+      }
+    ],
+    "airport_tip": "Ως τα τέλη Οκτωβρίου 2027 η S-Bahn δεν περνά από το Wien Mitte λόγω έργων. Ελέγξτε τα δρομολόγια από το αεροδρόμιο πριν ταξιδέψετε."
+  },
+  "attractions": [
+    {
+      "id": "stephansdom",
+      "name": "Καθεδρικός Αγίου Στεφάνου",
+      "name_local": "Stephansdom",
+      "priority": 1,
+      "type": "church",
+      "lat": 48.2085,
+      "lon": 16.3731,
+      "duration": 45,
+      "price": 0,
+      "hours": {
+        "default": "06:00-22:00",
+        "sun": "07:00-22:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Κατά τις λειτουργίες η επίσκεψη για τουρίστες περιορίζεται.",
+      "indoor": true,
+      "tip": "Χτίστηκε το 1147 και ξαναχτίστηκε το 1952 μετά τον Β' Παγκόσμιο. Η είσοδος είναι δωρεάν, θέλει εισιτήριο μόνο για τους πύργους (137 μ.).",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "pestsaeule",
+      "name": "Στήλη της Πανώλης",
+      "name_local": "Pestsäule",
+      "priority": 3,
+      "type": "monument",
+      "lat": 48.2087,
+      "lon": 16.3699,
+      "duration": 10,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": "Μνημείο για την πανώλη, δίπλα στον καθεδρικό.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "peterskirche",
+      "name": "Εκκλησία Αγίου Πέτρου",
+      "name_local": "Peterskirche",
+      "priority": 2,
+      "type": "church",
+      "lat": 48.2093,
+      "lon": 16.37,
+      "duration": 20,
+      "price": 0,
+      "hours":  {
+        "default": "8:00-19:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "hoher-markt",
+      "name": "Hoher Markt και ρολόι Anker",
+      "name_local": "Hoher Markt / Ankeruhr",
+      "priority": 2,
+      "type": "square",
+      "lat": 48.2111,
+      "lon": 16.374,
+      "duration": 20,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": "Κάθε ώρα εμφανίζεται διαφορετική φιγούρα. Στις 12:00 βγαίνουν όλες με μουσική.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null,
+      "best_time": "12:00"
+    },
+    {
+      "id": "maria-am-gestade",
+      "name": "Maria am Gestade",
+      "name_local": "Maria am Gestade",
+      "priority": 3,
+      "type": "church",
+      "lat": 48.2128,
+      "lon": 16.3708,
+      "duration": 15,
+      "price": 0,
+      "hours": {
+        "default": "07:00-18:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Γοτθική εκκλησία.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "jesuitenkirche",
+      "name": "Εκκλησία των Ιησουιτών",
+      "name_local": "Jesuitenkirche",
+      "priority": 3,
+      "type": "church",
+      "lat": 48.2093,
+      "lon": 16.378,
+      "duration": 15,
+      "price": 0,
+      "hours": {
+        "default": "08:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "griechenkirche",
+      "name": "Ελληνορθόδοξος Ναός Αγίας Τριάδας",
+      "name_local": "Griechenkirche zur Heiligen Dreifaltigkeit",
+      "priority": 2,
+      "type": "church",
+      "lat": 48.2117,
+      "lon": 16.3767,
+      "duration": 15,
+      "price": 0,
+      "hours": {
+        "default": "08:00-18:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Στην ελληνική συνοικία, δίπλα στην εκκλησία των Ιησουιτών.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "votivkirche",
+      "name": "Votivkirche",
+      "name_local": "Votivkirche",
+      "priority": 2,
+      "type": "church",
+      "lat": 48.2155,
+      "lon": 16.359,
+      "duration": 20,
+      "price": 0,
+      "hours": {
+        "tue": "10:00-16:00",
+        "wed": "10:00-16:00",
+        "thu": "10:00-16:00",
+        "fri": "10:00-16:00",
+        "sat": "11:00-19:00",
+        "sun": "09:00-13:00"
+      },
+      "closed": [
+        "mon"
+      ],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Νεογοτθικός καθολικός ναός του 1879. Δωρεάν είσοδος.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "palais-liechtenstein",
+      "name": "Palais Liechtenstein και Liechtensteinpark",
+      "name_local": "Gartenpalais Liechtenstein",
+      "priority": 3,
+      "type": "palace",
+      "lat": 48.2224,
+      "lon": 16.3591,
+      "duration": 60,
+      "price": null,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Ανοίγει μόνο για ξεναγήσεις και εκθέσεις. Δείτε το πρόγραμμα πριν πάτε.",
+      "indoor": true,
+      "tip": "Αξίζει αν τρέχει κάποια δωρεάν έκθεση, για να δείτε και το εσωτερικό.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "museumsquartier",
+      "name": "MuseumsQuartier και MQ Libelle",
+      "name_local": "MuseumsQuartier",
+      "priority": 1,
+      "type": "museum",
+      "lat": 48.2034,
+      "lon": 16.3584,
+      "duration": 60,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Η αυλή είναι πάντα ανοιχτή. Τα μουσεία και το MQ Libelle έχουν δικό τους ωράριο.",
+      "indoor": false,
+      "tip": "Καθίστε έξω για ένα ποτό. Η ταράτσα MQ Libelle πάνω από το Leopold Museum είναι δωρεάν, το ασανσέρ είναι αριστερά από το μουσείο.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "belvedere",
+      "name": "Belvedere Palace",
+      "name_local": "Oberes Belvedere",
+      "priority": 1,
+      "type": "museum",
+      "lat": 48.1915,
+      "lon": 16.3809,
+      "duration": 120,
+      "price": 23,
+      "price_note": "Η τιμή αλλάζει ανάλογα με τη μέρα. Online είναι συνήθως φθηνότερα.",
+      "hours": {
+        "default": "09:00-18:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Μνημείο UNESCO. Αξίζει περισσότερο το Άνω Belvedere, με την έκθεση του Klimt και «Το Φιλί».",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "karlskirche",
+      "name": "Εκκλησία του Αγίου Καρόλου",
+      "name_local": "Karlskirche",
+      "priority": 2,
+      "type": "church",
+      "lat": 48.1982,
+      "lon": 16.3718,
+      "duration": 30,
+      "price": 9.5,
+      "price_note": "Περιλαμβάνει το πανοραμικό ασανσέρ μέχρι τις τοιχογραφίες του τρούλου.",
+      "hours": {
+        "default": "09:00-18:00",
+        "sun": "11:00-19:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Μεγάλος τρούλος και ανάγλυφοι κίονες, αφιερωμένη στον Άγιο Κάρολο Βορρομαίο.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "wien-museum",
+      "name": "Wien Museum",
+      "name_local": "Wien Museum Karlsplatz",
+      "priority": 2,
+      "type": "museum",
+      "lat": 48.199,
+      "lon": 16.373,
+      "duration": 90,
+      "price": 0,
+      "hours": {
+        "tue": "09:00-18:00",
+        "wed": "09:00-18:00",
+        "thu": "09:00-21:00",
+        "fri": "09:00-18:00",
+        "sat": "10:00-18:00",
+        "sun": "10:00-18:00"
+      },
+      "closed": [
+        "mon"
+      ],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Μουσείο ιστορίας της πόλης στην πλατεία Karlsplatz. Δωρεάν είσοδος.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "albertina",
+      "name": "Albertina",
+      "name_local": "Albertina",
+      "priority": 1,
+      "type": "museum",
+      "lat": 48.2047,
+      "lon": 16.3681,
+      "duration": 120,
+      "price": 20,
+      "hours": {
+        "default": "10:00-18:00",
+        "wed": "10:00-21:00",
+        "fri": "10:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Οι πηγές διαφωνούν για το ποιες μέρες είναι ανοιχτό ως τις 21:00 (Τετ/Παρ ή Δευ/Παρ). Επιβεβαιώστε στο albertina.at.",
+      "indoor": true,
+      "tip": "Ανοιχτό ως τις 21:00. Van Gogh, Monet, Toulouse-Lautrec, Picasso. Από τα παγκάκια έξω έχετε θέα στην Όπερα.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "parlament",
+      "name": "Αυστριακό Κοινοβούλιο",
+      "name_local": "Parlament",
+      "priority": 1,
+      "type": "landmark",
+      "lat": 48.2083,
+      "lon": 16.3586,
+      "duration": 75,
+      "price": 0,
+      "hours": {
+        "mon": "08:00-13:00",
+        "tue": "08:00-18:00",
+        "wed": "08:00-18:00",
+        "thu": "08:00-21:00",
+        "fri": "08:00-18:00",
+        "sat": "09:00-17:00"
+      },
+      "closed": [
+        "sun"
+      ],
+      "closed_dates": [],
+      "hours_note": "Οι δωρεάν ξεναγήσεις γίνονται Δευτέρα–Σάββατο, με κράτηση online.",
+      "indoor": true,
+      "tip": "Δωρεάν ξενάγηση με κράτηση. Η πρόσοψη είναι εμπνευσμένη από την Ακαδημία Αθηνών, με άγαλμα της Αθηνάς στην είσοδο.",
+      "official_url": "https://www.parlament.gv.at",
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "rathaus",
+      "name": "Δημαρχείο και Rathauspark",
+      "name_local": "Rathaus",
+      "priority": 2,
+      "type": "landmark",
+      "lat": 48.2108,
+      "lon": 16.3573,
+      "duration": 30,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Εξωτερικά. Στο Rathausplatz στήνεται η μεγάλη χριστουγεννιάτικη αγορά.",
+      "indoor": false,
+      "tip": "Νεογοτθικό δημαρχείο. Στο πάρκο οι Βιεννέζοι αφιερώνουν τριανταφυλλιές σε αγαπημένα τους πρόσωπα.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "burgtheater",
+      "name": "Burgtheater",
+      "name_local": "Burgtheater",
+      "priority": 3,
+      "type": "landmark",
+      "lat": 48.2102,
+      "lon": 16.3614,
+      "duration": 10,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Εξωτερικά.",
+      "indoor": false,
+      "tip": "Το εθνικό θέατρο, απέναντι από το Δημαρχείο.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "minoritenkirche",
+      "name": "Minoritenkirche",
+      "name_local": "Wiener Minoritenkirche",
+      "priority": 2,
+      "type": "church",
+      "lat": 48.2097,
+      "lon": 16.3651,
+      "duration": 20,
+      "price": null,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Κρυμμένο διαμάντι: μέσα έχει αντίγραφο του Μυστικού Δείπνου του Da Vinci.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "palais-kinsky",
+      "name": "Palais Daun-Kinsky",
+      "name_local": "Palais Kinsky",
+      "priority": 3,
+      "type": "palace",
+      "lat": 48.2117,
+      "lon": 16.3655,
+      "duration": 15,
+      "price": 0,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Δωρεάν, ωραίο για φωτογραφίες.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "ferstel-passage",
+      "name": "Ferstel Passage",
+      "name_local": "Palais Ferstel",
+      "priority": 3,
+      "type": "shopping",
+      "lat": 48.2113,
+      "lon": 16.367,
+      "duration": 20,
+      "price": 0,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Στοά με μαγαζιά, καφέ και εστιατόρια.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "am-hof",
+      "name": "Am Hof",
+      "name_local": "Am Hof",
+      "priority": 3,
+      "type": "square",
+      "lat": 48.2108,
+      "lon": 16.3681,
+      "duration": 15,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": "Ιστορική πλατεία. Εδώ στήνονται οι πασχαλινές και οι χριστουγεννιάτικες αγορές.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "hofburg",
+      "name": "Hofburg και Μουσείο Σίσσυ",
+      "name_local": "Hofburg / Sisi Museum",
+      "priority": 1,
+      "type": "palace",
+      "lat": 48.2065,
+      "lon": 16.3655,
+      "duration": 120,
+      "price": 27,
+      "hours": {
+        "default": "09:00-17:30"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Τελευταία είσοδος 16:30. Το ανανεωμένο Μουσείο Σίσσυ άνοιξε στις 19 Νοεμβρίου 2026, οι νέες τιμές θέλουν έλεγχο.",
+      "indoor": true,
+      "tip": "Το πρώην αυτοκρατορικό παλάτι, σήμερα έδρα του Προέδρου. Το Μουσείο Σίσσυ μπαίνει στο «Sisi ticket».",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "heldenplatz",
+      "name": "Heldenplatz και Neue Burg",
+      "name_local": "Heldenplatz",
+      "priority": 2,
+      "type": "square",
+      "lat": 48.2063,
+      "lon": 16.3624,
+      "duration": 15,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": "Από το μπαλκόνι της Neue Burg ο Χίτλερ ανακοίνωσε την προσάρτηση της Αυστρίας.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "volksgarten",
+      "name": "Volksgarten και Ναός του Θησέα",
+      "name_local": "Volksgarten / Theseustempel",
+      "priority": 2,
+      "type": "park",
+      "lat": 48.2077,
+      "lon": 16.3613,
+      "duration": 30,
+      "price": 0,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": "Ο νεοκλασικός Ναός του Θησέα (1821) είναι μικρογραφία του Ηφαιστείου της Αθήνας.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "burggarten",
+      "name": "Burggarten και μνημείο Mozart",
+      "name_local": "Burggarten",
+      "priority": 3,
+      "type": "park",
+      "lat": 48.2047,
+      "lon": 16.3667,
+      "duration": 20,
+      "price": 0,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "schoenbrunn",
+      "name": "Ανάκτορο Σένμπρουν",
+      "name_local": "Schloss Schönbrunn",
+      "priority": 1,
+      "type": "palace",
+      "lat": 48.1849,
+      "lon": 16.3122,
+      "duration": 180,
+      "price": 28,
+      "price_note": "State Apartments 28€ (22 δωμάτια) ή Palace Ticket 38€ (40 δωμάτια).",
+      "price_options": [
+        {
+          "label": "State Apartments",
+          "price": 28
+        },
+        {
+          "label": "Palace Ticket",
+          "price": 38
+        }
+      ],
+      "hours": {
+        "default": "08:30-17:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Χειμερινό ωράριο. Από τέλη Μαρτίου έως Ιούνιο κλείνει 17:30, το καλοκαίρι αργότερα. Τελευταία είσοδος 45' πριν κλείσει. Οι κήποι ανοίγουν 06:30.",
+      "indoor": true,
+      "tip": "Το νούμερο 1 αξιοθέατο, το παλάτι της Σίσσυ. 1.441 δωμάτια, ανοιχτά τα 45. Μνημείο UNESCO. Οι κήποι είναι δωρεάν.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null,
+      "hours_seasons": [
+        {
+          "from": "04-01",
+          "to": "06-30",
+          "hours": {
+            "default": "08:30-17:30"
+          }
+        }
+      ],
+      "transport": "U4, στάση Schönbrunn"
+    },
+    {
+      "id": "gloriette",
+      "name": "Gloriette",
+      "name_local": "Gloriette",
+      "priority": 1,
+      "type": "viewpoint",
+      "lat": 48.1782,
+      "lon": 16.3088,
+      "duration": 45,
+      "price": 0,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Η ταράτσα με τη θέα ανοίγει εποχικά (Απρίλιος–Οκτώβριος). Ο χώρος γύρω είναι ανοιχτός όσο είναι ανοιχτό το πάρκο.",
+      "indoor": false,
+      "tip": "Στον λόφο πίσω από το Σένμπρουν (1775). Σήμερα είναι καφέ με πανοραμική θέα.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "tiergarten",
+      "name": "Ζωολογικός Κήπος Σένμπρουν",
+      "name_local": "Tiergarten Schönbrunn",
+      "priority": 2,
+      "type": "zoo",
+      "lat": 48.1824,
+      "lon": 16.3025,
+      "duration": 180,
+      "price": 30,
+      "hours": {
+        "default": "09:00-16:30"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Χειμερινό ωράριο. Το καλοκαίρι κλείνει 18:30.",
+      "indoor": false,
+      "tip": "Από τους παλαιότερους ζωολογικούς κήπους της Ευρώπης.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "stadtpark",
+      "name": "Stadtpark",
+      "name_local": "Stadtpark",
+      "priority": 2,
+      "type": "park",
+      "lat": 48.2042,
+      "lon": 16.3786,
+      "duration": 30,
+      "price": 0,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": "Αγάλματα καλλιτεχνών και συνθετών, με πιο γνωστό το επίχρυσο του Johann Strauss II.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null,
+      "transport": "U4, στάση Stadtpark"
+    },
+    {
+      "id": "franz-von-assisi",
+      "name": "Εκκλησία Αγίου Φραγκίσκου της Ασίζης",
+      "name_local": "Franz-von-Assisi-Kirche",
+      "priority": 3,
+      "type": "church",
+      "lat": 48.2228,
+      "lon": 16.3962,
+      "duration": 20,
+      "price": null,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Φαίνεται καλύτερα από τη γέφυρα πάνω από τον Δούναβη.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null,
+      "transport": "U4 και μετά U1 μέχρι Vorgartenstraße"
+    },
+    {
+      "id": "prater",
+      "name": "Prater και Riesenrad",
+      "name_local": "Prater / Wiener Riesenrad",
+      "priority": 2,
+      "type": "amusement",
+      "lat": 48.2166,
+      "lon": 16.3958,
+      "duration": 90,
+      "price": null,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Το Riesenrad λειτουργεί όλο τον χρόνο από τις 10:00. Η ώρα κλεισίματος αλλάζει ανά εποχή.",
+      "indoor": false,
+      "tip": "Μεγάλο λούνα παρκ με τη γνωστή ρόδα Riesenrad.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "hundertwasserhaus",
+      "name": "Hundertwasserhaus",
+      "name_local": "Hundertwasserhaus",
+      "priority": 1,
+      "type": "landmark",
+      "lat": 48.2072,
+      "lon": 16.3944,
+      "duration": 20,
+      "price": 0,
+      "hours": {
+        "default": "24h"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Μόνο εξωτερικά, είναι κατοικίες.",
+      "indoor": false,
+      "tip": "Τα πολύχρωμα σπίτια του Hundertwasser.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "kunsthauswien",
+      "name": "KunstHausWien (Μουσείο Hundertwasser)",
+      "name_local": "KunstHausWien",
+      "priority": 2,
+      "type": "museum",
+      "lat": 48.2109,
+      "lon": 16.3934,
+      "duration": 75,
+      "price": 16,
+      "hours": {
+        "default": "10:00-18:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Στο καφέ του μουσείου, το Café Friedlich, κάντε στάση.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "naschmarkt",
+      "name": "Naschmarkt",
+      "name_local": "Naschmarkt",
+      "priority": 1,
+      "type": "market",
+      "lat": 48.1985,
+      "lon": 16.3627,
+      "duration": 60,
+      "price": 0,
+      "hours": {
+        "default": "06:00-21:00",
+        "sat": "06:00-18:00"
+      },
+      "closed": [
+        "sun"
+      ],
+      "closed_dates": [],
+      "hours_note": "Οι πάγκοι κλείνουν την Κυριακή. Τα εστιατόρια της αγοράς μένουν ανοιχτά.",
+      "indoor": false,
+      "tip": "Υπαίθρια αγορά. Τα φθηνότερα σουβενίρ τα βρίσκετε σε ένα μικρό μαγαζάκι εδώ.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "christmas-rathausplatz",
+      "name": "Χριστουγεννιάτικη αγορά Rathausplatz",
+      "name_local": "Rathausplatz",
+      "priority": 1,
+      "type": "christmas_market",
+      "lat": 48.2106,
+      "lon": 16.3583,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-13",
+        "to": "2026-12-26"
+      },
+      "hours": {
+        "default": "10:00-22:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U2, στάση Rathaus",
+      "verify": true
+    },
+    {
+      "id": "christmas-schoenbrunn",
+      "name": "Χριστουγεννιάτικη αγορά Schönbrunn",
+      "name_local": "Schönbrunn",
+      "priority": 1,
+      "type": "christmas_market",
+      "lat": 48.1858,
+      "lon": 16.3128,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-06",
+        "to": "2027-01-06"
+      },
+      "hours": {
+        "default": "10:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U4, στάση Schönbrunn",
+      "verify": true
+    },
+    {
+      "id": "christmas-stephansplatz",
+      "name": "Χριστουγεννιάτικη αγορά Stephansplatz",
+      "name_local": "Stephansplatz",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.2085,
+      "lon": 16.3725,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-06",
+        "to": "2026-12-26"
+      },
+      "hours": {
+        "default": "11:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U1 ή U3, στάση Stephansplatz",
+      "verify": true
+    },
+    {
+      "id": "christmas-spittelberg",
+      "name": "Χριστουγεννιάτικη αγορά Spittelberg",
+      "name_local": "Spittelberg",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.2036,
+      "lon": 16.355,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-13",
+        "to": "2026-12-23"
+      },
+      "hours": {
+        "default": "14:00-21:30",
+        "sat": "11:00-21:30",
+        "sun": "11:00-21:30"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U2 ή U3, στάση Volkstheater",
+      "verify": true
+    },
+    {
+      "id": "christmas-belvedere",
+      "name": "Χριστουγεννιάτικη αγορά Belvedere",
+      "name_local": "Belvedere",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.1917,
+      "lon": 16.3805,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-20",
+        "to": "2026-12-31"
+      },
+      "hours": {
+        "default": "11:00-21:00",
+        "sat": "10:00-21:00",
+        "sun": "10:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "Τραμ D, στάση Schloss Belvedere",
+      "verify": true
+    },
+    {
+      "id": "christmas-maria-theresien",
+      "name": "Χριστουγεννιάτικη αγορά Maria-Theresien-Platz",
+      "name_local": "Maria-Theresien-Platz",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.2045,
+      "lon": 16.3605,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-20",
+        "to": "2026-12-26"
+      },
+      "hours": {
+        "default": "11:00-16:00",
+        "sat": "10:00-21:00",
+        "sun": "10:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U2, στάση Museumsquartier",
+      "verify": true
+    },
+    {
+      "id": "christmas-freyung",
+      "name": "Χριστουγεννιάτικη αγορά Freyung",
+      "name_local": "Freyung",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.2119,
+      "lon": 16.3655,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-14",
+        "to": "2026-12-23"
+      },
+      "hours": {
+        "default": "10:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U3, στάση Herrengasse",
+      "verify": true
+    },
+    {
+      "id": "christmas-am-hof",
+      "name": "Χριστουγεννιάτικη αγορά Am Hof",
+      "name_local": "Am Hof",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.2108,
+      "lon": 16.3678,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-13",
+        "to": "2026-12-23"
+      },
+      "hours": {
+        "default": "11:00-21:00",
+        "fri": "10:00-21:00",
+        "sat": "10:00-21:00",
+        "sun": "10:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U3, στάση Herrengasse",
+      "verify": true
+    },
+    {
+      "id": "christmas-karlsplatz",
+      "name": "Χριστουγεννιάτικη αγορά Karlsplatz",
+      "name_local": "Karlsplatz",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.1988,
+      "lon": 16.3715,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-13",
+        "to": "2026-12-23"
+      },
+      "hours": {
+        "default": "12:00-20:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U1, U2 ή U4, στάση Karlsplatz",
+      "verify": true
+    },
+    {
+      "id": "christmas-altes-akh",
+      "name": "Χριστουγεννιάτικη αγορά Altes AKH",
+      "name_local": "Altes AKH",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.216,
+      "lon": 16.353,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-13",
+        "to": "2026-12-23"
+      },
+      "hours": {
+        "default": "14:00-22:00",
+        "fri": "14:00-23:00",
+        "sat": "11:00-23:00",
+        "sun": "11:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "Τραμ 43 ή 44, στάση Lange Gasse",
+      "verify": true
+    },
+    {
+      "id": "christmas-schwarzenbergplatz",
+      "name": "Χριστουγεννιάτικη αγορά Schwarzenbergplatz",
+      "name_local": "Schwarzenbergplatz",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.201,
+      "lon": 16.376,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-13",
+        "to": "2026-12-26"
+      },
+      "hours": {
+        "default": "11:00-21:00",
+        "sat": "10:00-21:00",
+        "sun": "10:00-21:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "Τραμ D ή 71, στάση Schwarzenbergplatz",
+      "verify": true
+    },
+    {
+      "id": "christmas-prater",
+      "name": "Χριστουγεννιάτικη αγορά Prater",
+      "name_local": "Prater",
+      "priority": 2,
+      "type": "christmas_market",
+      "lat": 48.2163,
+      "lon": 16.396,
+      "duration": 45,
+      "price": 0,
+      "available": {
+        "from": "2026-11-20",
+        "to": "2027-01-06"
+      },
+      "hours": {
+        "default": "12:00-22:00",
+        "sat": "11:00-22:00",
+        "sun": "11:00-22:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": null,
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-10",
+        "price": "2026-10"
+      },
+      "image": null,
+      "transport": "U1 ή U2, στάση Praterstern",
+      "verify": true
+    }
+  ],
+  "food": [
+    {
+      "id": "schnitzel-wirt",
+      "name": "Schnitzel Wirt",
+      "priority": 1,
+      "type": "restaurant",
+      "meal": [
+        "lunch",
+        "dinner"
+      ],
+      "lat": 48.2015,
+      "lon": 16.3495,
+      "duration": 75,
+      "price_level": 1,
+      "avg_per_person": null,
+      "price_note": "Σνίτσελ γύρω στα 12,50€, φτάνει για δύο άτομα.",
+      "hours": {
+        "default": "10:45-21:30"
+      },
+      "closed": [
+        "mon",
+        "sun"
+      ],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Η οικονομική και αυθεντική εναλλακτική. Αποφύγετε το τουριστικό και ακριβό Figlmüller.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "pizza-mari",
+      "name": "Pizza Mari",
+      "priority": 1,
+      "type": "restaurant",
+      "meal": [
+        "lunch",
+        "dinner"
+      ],
+      "lat": 48.2207,
+      "lon": 16.3769,
+      "duration": 75,
+      "price_level": null,
+      "avg_per_person": null,
+      "hours": {
+        "tue": "12:00-15:00,17:30-22:30",
+        "wed": "12:00-15:00,17:30-22:30",
+        "thu": "12:00-15:00,17:30-22:30",
+        "fri": "12:00-15:00,17:30-22:30",
+        "sat": "12:00-22:30",
+        "sun": "12:00-22:00"
+      },
+      "closed": [
+        "mon"
+      ],
+      "closed_dates": [],
+      "hours_note": "Οι ώρες είναι για την πίτσα. Το μαγαζί μένει ανοιχτό για ποτό και γλυκό.",
+      "indoor": true,
+      "tip": "Ναπολιτάνικη πίτσα.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "paremi",
+      "name": "PARÉMI",
+      "priority": 1,
+      "type": "cafe",
+      "meal": [
+        "breakfast",
+        "snack"
+      ],
+      "lat": 48.209,
+      "lon": 16.3767,
+      "duration": 30,
+      "price_level": null,
+      "avg_per_person": null,
+      "address": "Bäckerstraße 10",
+      "hours": {
+        "default": "07:30-18:00"
+      },
+      "closed": [
+        "mon",
+        "sun"
+      ],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Πολύ καλά γλυκά. Γαλλικό αρτοποιείο στην Bäckerstraße, πίσω από τον καθεδρικό.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "demel-stephansplatz",
+      "name": "Demel (Stephansplatz)",
+      "priority": 2,
+      "type": "cafe",
+      "meal": [
+        "snack"
+      ],
+      "lat": 48.2083,
+      "lon": 16.3727,
+      "duration": 30,
+      "price_level": null,
+      "avg_per_person": null,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Απέναντι από τον καθεδρικό. Έχει Kaiserschmarrn σε πακέτο και κλείνει αργότερα από το κεντρικό.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null,
+      "verify": true
+    },
+    {
+      "id": "no-panic-coffee",
+      "name": "No Panic Coffee",
+      "priority": 3,
+      "type": "cafe",
+      "meal": [
+        "snack"
+      ],
+      "lat": 48.1987,
+      "lon": 16.369,
+      "duration": 30,
+      "price_level": null,
+      "avg_per_person": null,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Στάση για καφέ κοντά στην Karlskirche.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null,
+      "verify": true
+    },
+    {
+      "id": "bitzinger",
+      "name": "Bitzinger Würstelstand",
+      "priority": 2,
+      "type": "street_food",
+      "meal": [
+        "lunch",
+        "snack"
+      ],
+      "lat": 48.2045,
+      "lon": 16.369,
+      "duration": 20,
+      "price_level": 1,
+      "avg_per_person": null,
+      "hours": {
+        "default": "08:00-04:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": false,
+      "tip": "Το περίπτερο με τα λουκάνικα ακριβώς κάτω από την Albertina.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "cafe-friedlich",
+      "name": "Café Friedlich",
+      "priority": 2,
+      "type": "cafe",
+      "meal": [
+        "snack",
+        "lunch"
+      ],
+      "lat": 48.2109,
+      "lon": 16.3934,
+      "duration": 45,
+      "price_level": null,
+      "avg_per_person": null,
+      "hours": {
+        "default": "10:00-18:00"
+      },
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": null,
+      "indoor": true,
+      "tip": "Το καφέ του μουσείου Hundertwasser.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": "2026-12",
+        "price": null
+      },
+      "image": null
+    },
+    {
+      "id": "cafe-gloriette",
+      "name": "Café Gloriette",
+      "priority": 2,
+      "type": "cafe",
+      "meal": [
+        "snack",
+        "lunch"
+      ],
+      "lat": 48.1782,
+      "lon": 16.3088,
+      "duration": 45,
+      "price_level": null,
+      "avg_per_person": null,
+      "hours": null,
+      "closed": [],
+      "closed_dates": [],
+      "hours_note": "Ανοίγει 09:00 και κλείνει περίπου μία ώρα πριν κλείσει το πάρκο (νωρίς τον χειμώνα).",
+      "indoor": true,
+      "tip": "Καφές με πανοραμική θέα πάνω από το Σένμπρουν.",
+      "official_url": null,
+      "affiliate_url": null,
+      "checked": {
+        "hours": null,
+        "price": null
+      },
+      "image": null
+    }
+  ]
+}
