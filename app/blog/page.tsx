@@ -24,6 +24,13 @@ export const metadata: Metadata = {
 // Newest first — the first entry is shown as the featured post.
 const Posts = [
     {
+        name: "Τριήμερο Καθαράς Δευτέρας 2027",
+        slug: "kathara-deftera-2027-taksidi",
+        image: "/blog_images/kathara-deftera-1.jpg",
+        title: "Πού να Πάτε το Τριήμερο της Καθαράς Δευτέρας 2027",
+        description: "Βαλένθια με τις Fallas, Ρώμη, Βουδαπέστη, Βιέννη, Κρακοβία, Βουκουρέστι και Τίρανα — 7 ιδέες για το τριήμερο 13–15 Μαρτίου."
+    },
+    {
         name: "Οι πιο φθηνές πόλεις για city break 2027",
         slug: "fthines-poleis-city-break-2027",
         image: "/blog_images/city-break-2027-1.jpg",

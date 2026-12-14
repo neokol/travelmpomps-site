@@ -1,0 +1,7 @@
+# Send the default Netlify subdomain to the real domain,
+# so search engines see only one copy of the site.
+[[redirects]]
+  from = "https://travelmpomps.netlify.app/*"
+  to = "https://travelmpomps.gr/:splat"
+  status = 301
+  force = true

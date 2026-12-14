@@ -29,7 +29,7 @@ export default function LandingHero() {
                     Αναλυτικά Προγράμματα και Πρακτικές Συμβουλές για την Περιπέτειά σας
                 </h3>
                 <Link
-                    href={`/destinations/`}>
+                    href="/destinations">
                     <button className="relative mt-8 px-8 py-3 text-lg font-semibold text-black group">
                         <span className="absolute inset-0 w-full h-full  bg-white rounded-full group-hover:border-amber-300 transition-all "></span>
                         <span className="relative z-10 flex items-center justify-center">

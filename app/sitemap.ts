@@ -129,7 +129,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: `${baseUrl}/blog/christougenna-londino`,
-            lastModified: new Date('2025-11-13'),
+            lastModified: new Date('2026-12-14'),
             changeFrequency: 'yearly' as const,
             priority: 0.7,
         },
@@ -202,6 +202,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         {
             url: `${baseUrl}/blog/fthines-poleis-city-break-2027`,
             lastModified: new Date('2026-11-23'),
+            changeFrequency: 'monthly' as const,
+            priority: 0.7,
+        },
+        {
+            url: `${baseUrl}/blog/kathara-deftera-2027-taksidi`,
+            lastModified: new Date('2026-12-14'),
             changeFrequency: 'monthly' as const,
             priority: 0.7,
         }

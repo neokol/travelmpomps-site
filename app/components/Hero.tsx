@@ -21,7 +21,7 @@ export const Hero = () => {
                 {/* Shorter button */}
                 <div className="flex">
                 <Link
-                    href={`/destinations/`}>
+                    href="/destinations">
                     <button className="px-4 py-2 bg-[#F76808] text-white rounded-md hover:bg-[#22333B] transition-colors duration-200">
                         Explore
                     </button>
